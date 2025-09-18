@@ -15,3 +15,5 @@ Esta é a minha seleção de filmes essenciais.
 - [ ] O Labirinto do Fauno
 - [ ] Pato Donald no País da Matemágica
 - [ ] Maze Runner
+- [ ] Harry Potter
+- [ ] Meu Malvado Favorito
